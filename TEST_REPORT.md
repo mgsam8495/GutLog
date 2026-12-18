@@ -14,7 +14,7 @@ Pass covers the named checks. Fail identifies a requirement that remains unmet. 
 | npm test | Pass | Six Node tests passed. |
 | npm run e2e | Pass | Six production Playwright tests passed. Same suite uses CHROMIUM_PATH when supplied. |
 | Real iOS / Android, Firefox and Safari | Not Tested | Viewport emulation in Chromium only. |
-| Public GitHub and Vercel publication | Fail | No authenticated publishing session. |
+| Vercel publication | Fail | No authenticated Vercel session. |
 | Vercel availability, anonymous navigation, interactions and reload | Not Tested | No deployment URL. |
 
 ## Requirements traceability
@@ -35,7 +35,7 @@ Test names refer to tests/diary.spec.ts and tests/data.test.ts. The scope of eac
 | F09 | Exact upper bound included, same moment excluded, 4 pairs vs 2 unique, selected dates only | Overlap test, 6-hour UI check | Pass |
 | F10 | 30-day report, CSV download and content, browser print output | Diary round trip, CSV row width and formula guard, two-page fixture PDF | Pass |
 | F11 | Reload, JSON download, confirmed deletion, restore, reject invalid structure and duplicate IDs | Diary round trip and backup integrity | Pass |
-| F12 | Source prepared under Git, remote release missing | Login required | Fail |
+| F12 | GitHub repository created, Vercel release pending | Vercel login required | Fail |
 
 ## Scope and corrections
 - Initial server startup failed on interface enumeration. Binding loopback resolved it. A concurrent dev lock was avoided by starting the smoke test in a clean checkout.
@@ -50,6 +50,6 @@ Test names refer to tests/diary.spec.ts and tests/data.test.ts. The scope of eac
 | PRD (40) | Nine numbered topics, named population, three scenarios, page mapping, priorities and acceptance checks present. F12 is explicitly outstanding. |
 | Website (45) | Four navigable sections, responsive UI, persistent editing and analysis verified locally. Required public Vercel deployment remains unmet. |
 | AI report (15) | Tools, tasks, four prompt excerpts, user decisions, generated changes, actual errors and recovery described. Final deployment link is outstanding. |
-| Submission | PDFs, source, README and local verification available. Both remote links and signed-out verification are pending. |
+| Submission | PDFs, source, README and local verification available. The Vercel URL and signed-out verification are pending. |
 
 No numerical grade is assigned.

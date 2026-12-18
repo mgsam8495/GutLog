@@ -43,6 +43,6 @@ The following Korean excerpts preserve the original instructions. The third excl
 ## 6. Final Vercel Deployment URL
 Vercel Deployment URL — PENDING_VERCEL
 
-GitHub Repository URL — PENDING_GITHUB
+GitHub Repository URL — https://github.com/mgsam8495/GutLog
 
 Local verification is documented in TEST_REPORT.md. Public access must be checked separately before submission.

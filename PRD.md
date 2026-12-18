@@ -86,4 +86,8 @@ Use Korean labels, teal accents, pale backgrounds and distinct meal and symptom 
 4. Run build, calculation and browser checks. Reconcile the feature list.
 5. Publish, verify anonymous access and attach final links and PDFs.
 
-**Implementation review.** F01–F11 are implemented locally. The four sections share one route and custom queries cover up to 366 days to bound chart and calendar work. F12 awaits authenticated release. See TEST_REPORT.md for traceability.
+**Implementation review.** F01–F11 are implemented locally. The four sections share one route and custom queries cover up to 366 days to bound chart and calendar work. F12 awaits Vercel deployment and public verification. See TEST_REPORT.md for traceability.
+
+GitHub Repository URL — https://github.com/mgsam8495/GutLog
+
+Vercel Deployment URL — PENDING_VERCEL

@@ -12,3 +12,6 @@ No diary exports or private credentials belong in this repository.
 
 ## Packaging checks
 A trial on a disposable copy caught incorrect font sizing in the URL helper. Measuring at one point fixed the scaling. A second trial inserted both sample links into both PDF copies. The originals retain pending fields. Text extraction and page-bound checks covered four PRD pages and two report pages.
+
+## GitHub publication
+The user signed in to GitHub. Codex created the public repository at https://github.com/mgsam8495/GutLog and updated the submission documents. Vercel verification remains separate.
