@@ -85,3 +85,5 @@ Use Korean labels, teal accents, pale backgrounds and distinct meal and symptom 
 3. Complete history, comparisons, export and recovery.
 4. Run build, calculation and browser checks. Reconcile the feature list.
 5. Publish, verify anonymous access and attach final links and PDFs.
+
+**Implementation review.** F01–F11 are implemented locally. The four sections share one route and custom queries cover up to 366 days to bound chart and calendar work. F12 awaits authenticated release. See TEST_REPORT.md for traceability.
