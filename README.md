@@ -16,7 +16,7 @@ People tracking recurring bowel symptoms, including people living with ulcerativ
 - Report summarizes recorded observations. Print to PDF or download CSV. Open the sliders icon for JSON recovery and deletion.
 
 ## Technology Stack
-Next.js App Router, React, TypeScript, Tailwind CSS, Recharts, Lucide, bundled Noto Sans KR, Zod, LocalStorage, Node tests and Playwright. Git tracks changes. GitHub hosts the project. Vercel is the deployment target.
+Next.js App Router, React, TypeScript, Tailwind CSS, Recharts, Lucide, bundled Noto Sans KR, Zod, LocalStorage, Node tests and Playwright. Git tracks changes. GitHub hosts the project. Vercel serves the production site.
 
 ## Project Structure
 | Path | Responsibility |
@@ -68,6 +68,6 @@ Optional authentication, cloud synchronization, photo recognition and external m
 ## Release
 GitHub Repository URL — https://github.com/mgsam8495/GutLog
 
-Vercel Deployment URL — PENDING_VERCEL
+Vercel Deployment URL — https://gut-log-seven.vercel.app
 
-See SUBMISSION.md for release steps and TEST_REPORT.md for verified scope.
+See SUBMISSION.md for the submission checklist and TEST_REPORT.md for verified scope.

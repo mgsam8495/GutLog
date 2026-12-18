@@ -41,8 +41,8 @@ The following Korean excerpts preserve the original instructions. The third excl
 - Storage remains device-specific and unencrypted. JSON backup mitigates loss, but users must protect the file. Synthetic checks do not establish medical validity or performance on every device.
 
 ## 6. Final Vercel Deployment URL
-Vercel Deployment URL — PENDING_VERCEL
+Vercel Deployment URL — https://gut-log-seven.vercel.app
 
 GitHub Repository URL — https://github.com/mgsam8495/GutLog
 
-Local verification is documented in TEST_REPORT.md. Public access must be checked separately before submission.
+Chrome opened all four sections. In isolated Chromium tests, a synthetic entry survived reload. The runner used curl to fetch public assets after a proxy certificate error. See TEST_REPORT.md for the full test scope.
