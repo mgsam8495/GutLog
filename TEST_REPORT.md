@@ -14,8 +14,8 @@ Pass covers the named checks. Fail identifies a requirement that remains unmet. 
 | npm test | Pass | Six Node tests passed. |
 | npm run e2e | Pass | Six production Playwright tests passed. Same suite uses CHROMIUM_PATH when supplied. |
 | Real iOS / Android, Firefox and Safari | Not Tested | Viewport emulation in Chromium only. |
-| Vercel publication | Fail | No authenticated Vercel session. |
-| Vercel availability, anonymous navigation, interactions and reload | Not Tested | No deployment URL. |
+| Vercel publication | Pass | https://gut-log-seven.vercel.app |
+| Vercel availability, anonymous navigation, interactions and reload | Pass | Separate browser session, four sections and synthetic entry retained on reload. |
 
 ## Requirements traceability
 Test names refer to tests/diary.spec.ts and tests/data.test.ts. The scope of each result is the behavior listed.
@@ -35,7 +35,7 @@ Test names refer to tests/diary.spec.ts and tests/data.test.ts. The scope of eac
 | F09 | Exact upper bound included, same moment excluded, 4 pairs vs 2 unique, selected dates only | Overlap test, 6-hour UI check | Pass |
 | F10 | 30-day report, CSV download and content, browser print output | Diary round trip, CSV row width and formula guard, two-page fixture PDF | Pass |
 | F11 | Reload, JSON download, confirmed deletion, restore, reject invalid structure and duplicate IDs | Diary round trip and backup integrity | Pass |
-| F12 | GitHub repository created, Vercel release pending | Vercel login required | Fail |
+| F12 | GitHub source and public Vercel release | Production browser smoke test | Pass |
 
 ## Scope and corrections
 - Initial server startup failed on interface enumeration. Binding loopback resolved it. A concurrent dev lock was avoided by starting the smoke test in a clean checkout.
@@ -47,9 +47,15 @@ Test names refer to tests/diary.spec.ts and tests/data.test.ts. The scope of eac
 ## Assignment self-review
 | Rubric | Status and evidence |
 |---|---|
-| PRD (40) | Nine numbered topics, named population, three scenarios, page mapping, priorities and acceptance checks present. F12 is explicitly outstanding. |
-| Website (45) | Four navigable sections, responsive UI, persistent editing and analysis verified locally. Required public Vercel deployment remains unmet. |
-| AI report (15) | Tools, tasks, four prompt excerpts, user decisions, generated changes, actual errors and recovery described. Final deployment link is outstanding. |
-| Submission | PDFs, source, README and local verification available. The Vercel URL and signed-out verification are pending. |
+| PRD (40) | Nine numbered topics, named population, three scenarios, page mapping, priorities and acceptance checks present. F12 is covered by the public smoke test. |
+| Website (45) | Four navigable sections, responsive UI, persistent editing and analysis verified locally. The production site was also checked separately. |
+| AI report (15) | Tools, tasks, four prompt excerpts, user decisions, generated changes, actual errors and recovery described. The final deployment link is in section 6. |
+| Submission | PDFs, source, README and local verification available. The deployment link and public access check are recorded above. |
 
 No numerical grade is assigned.
+
+## Production verification · 18 December 2026
+
+- The public URL returned HTTP 200 to a request without credentials. A direct Chrome visit opened the Korean dashboard. Navigation to History, Analytics, Report and back to Home returned the expected page headings.
+- The isolated Chromium runner could not establish a direct connection through the environment proxy. Its certificate check failed and a Playwright network request also failed. For the repeat run, the test harness fetched the public HTML and assets through curl with normal TLS verification, no account cookies and no local app server. It provided these responses to Chromium on the production origin and reused downloaded static assets. This checks the deployed application separately from Chromium's direct TLS connection.
+- All six cases passed against those responses. Checks included the three navigation widths, adding and editing entries, reloading, analytics, export and recovery, historical dose checks and lifestyle changes. All test records stayed in isolated test profiles. No patient data was used.
